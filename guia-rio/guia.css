@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: rgb(243, 213, 147);
+    padding: 20px 40px;
+}
+
+h1 {
+    color: rgb(25, 0, 255);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+h2,
+h3 {
+    color: crimson;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.8);
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* ===== Passo 4: Lista de curiosidades ===== */
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+li {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* ===== Passo 5: Imagens ===== */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    display: block;
+    margin: 20px auto;
+}
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    font-size: 16px;
+    font-style: italic;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+
+.principal img {
+    width: 1000px;
+    height: 500px;
+    object-fit: cover;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.galeria img {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+video {
+    display: block;
+    width: 80%;
+    margin: 20px auto;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+
+
+.destaque {
+    background-color: #fff3d6;
+    border: 2px dashed crimson;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.destaque p {
+    font-weight: bold;
+    margin-bottom: 0;
+}
